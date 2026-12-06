@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "karybase": {
+      "type": "streamable-http",
+      "url": "https://api.karybase.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "dcr"
+            },
+            "baseScopes": [
+              "karybase:read",
+              "karybase:write",
+              "offline_access"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

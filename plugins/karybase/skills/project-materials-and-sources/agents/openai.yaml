@@ -1,0 +1,11 @@
+interface:
+  display_name: "Projects"
+  short_description: "Navigate project work, documentation, and costs."
+  default_prompt: "Use $project-materials-and-sources to review this Karybase project and explain where to manage its work and documentation."
+dependencies:
+  tools:
+    - type: mcp
+      value: karybase
+      description: Read project details, material allocations, and project sources.
+      transport: streamable_http
+      url: https://api.karybase.com/mcp

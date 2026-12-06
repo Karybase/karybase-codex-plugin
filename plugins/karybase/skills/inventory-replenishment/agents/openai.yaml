@@ -1,0 +1,11 @@
+interface:
+  display_name: Inventory replenishment
+  short_description: Review low stock and open purchase supply.
+  default_prompt: Check low stock and existing purchase supply in Karybase.
+dependencies:
+  tools:
+    - type: mcp
+      value: karybase
+      description: Read current inventory and purchase supply.
+      transport: streamable_http
+      url: https://api.karybase.com/mcp

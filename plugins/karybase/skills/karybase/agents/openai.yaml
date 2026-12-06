@@ -1,0 +1,11 @@
+interface:
+  display_name: "Karybase"
+  short_description: "Explore Karybase ERP and find the right workflow."
+  default_prompt: "Use $karybase to explain the ERP modules and help me find the right workflow."
+dependencies:
+  tools:
+    - type: mcp
+      value: karybase
+      description: Read the connected Karybase organization's data with named tools or Search and Execute.
+      transport: streamable_http
+      url: https://api.karybase.com/mcp

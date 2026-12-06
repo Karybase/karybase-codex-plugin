@@ -1,0 +1,11 @@
+interface:
+  display_name: Purchase coverage
+  short_description: Find orders, suppliers, and open supply.
+  default_prompt: Find the Karybase order or supplier and report its current status.
+dependencies:
+  tools:
+    - type: mcp
+      value: karybase
+      description: Read purchase orders, suppliers, and open supply.
+      transport: streamable_http
+      url: https://api.karybase.com/mcp

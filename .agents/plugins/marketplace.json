@@ -1,0 +1,20 @@
+{
+  "name": "karybase",
+  "interface": {
+    "displayName": "Karybase"
+  },
+  "plugins": [
+    {
+      "name": "karybase",
+      "source": {
+        "source": "local",
+        "path": "./plugins/karybase"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

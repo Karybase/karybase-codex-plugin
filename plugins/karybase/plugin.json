@@ -1,0 +1,50 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "karybase",
+  "version": "0.2.0",
+  "description": "Read inventory, purchasing, project and sales data from Karybase ERP, and update projects, Pages and linked work with undo.",
+  "author": {
+    "name": "Karybase",
+    "email": "support@karybase.com",
+    "url": "https://www.karybase.com"
+  },
+  "homepage": "https://www.karybase.com",
+  "repository": "https://github.com/Karybase/karybase-codex-plugin",
+  "license": "UNLICENSED",
+  "keywords": [
+    "karybase",
+    "erp",
+    "inventory",
+    "purchasing",
+    "projects",
+    "mcp"
+  ],
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/karybase/SKILL.md",
+      "interface": {
+        "displayName": "Karybase",
+        "shortDescription": "Read and update your Karybase data",
+        "longDescription": "Connect Karybase to Codex to look up inventory, stock levels, suppliers, purchase orders, projects and sales, and to keep project documentation in Karybase: update project fields and parents, write descriptions and Pages, and link related work. Every change returns an undo ID.",
+        "developerName": "Karybase",
+        "category": "Business & Operations",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://www.karybase.com",
+        "supportURL": "https://www.karybase.com/contact",
+        "privacyPolicyURL": "https://www.karybase.com/privacy-policy",
+        "termsOfServiceURL": "https://www.karybase.com/terms-of-service",
+        "defaultPrompt": [
+          "Use Karybase to check which inventory items are running low.",
+          "Document this change in its Karybase project Page.",
+          "Link these two Karybase projects and set the new one's parent."
+        ],
+        "brandColor": "#6116AC",
+        "composerIcon": "./assets/logo-icon.png",
+        "logo": "./assets/logo-icon.png"
+      }
+    }
+  }
+}
